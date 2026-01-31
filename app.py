@@ -1,3 +1,7 @@
+import streamlit as st
+st.write("✅ APP FILE LOADED")
+st.write("✅ If you see this, Streamlit Cloud is executing app.py")
+
 import os
 import streamlit as st
 from resume_parser import extract_text
